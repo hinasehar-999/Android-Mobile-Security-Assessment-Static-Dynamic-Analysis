@@ -1,0 +1,20 @@
+=== DEVICE MODEL ===
+itel P682LP
+=== ANDROID VERSION ===
+11
+=== SECURITY PATCH ===
+2023-07-05
+=== VERIFIED BOOT ===
+green
+=== BOOTLOADER LOCK ===
+1
+=== ENCRYPTION ===
+encrypted
+=== SELINUX ===
+Enforcing
+=== ADB ENABLED ===
+1
+=== APPLOCK PRO ===
+    userId=10230
+    versionCode=57700 minSdk=24 targetSdk=35
+    versionName=5.7.7
